@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="utf-8">
+   <meta content="width=device-width, initial-scale=1.0" name="viewport">
+   <title>Ngo wepsides</title>
+   <meta name="description" content="">
+   <meta name="keywords" content="">
+   <!-- Favicons -->
+   <link href="assets/img/favicon.png" rel="icon">
+   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+   <!-- Fonts -->
+   <link href="https://fonts.googleapis.com" rel="preconnect">
+   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+   <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet">
+   <!-- Vendor CSS Files -->
+   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+   <!-- Main CSS File -->
+   <link href="assets/css/main.css" rel="stylesheet">
+   <!-- =======================================================
+         * Template Name: Eventix
+         * Template URL: https://bootstrapmade.com/eventix-bootstrap-events-website-template/
+         * Updated: Sep 06 2025 with Bootstrap v5.3.8
+         * Author: BootstrapMade.com
+         * License: https://bootstrapmade.com/license/
+         ======================================================== -->
+   <style>
+      /* HERO */
+      .hero-section {
+         background: linear-gradient(135deg, #f6fdf3, #ffffff);
+      }
+
+      .hero-title {
+         font-size: 44px;
+         font-weight: 800;
+         color: #1f2937;
+      }
+
+      .hero-subtitle {
+         font-size: 18px;
+         color: #16a34a;
+         font-weight: 600;
+      }
+
+      .hero-description {
+         font-size: 16px;
+         color: #4b5563;
+         line-height: 1.7;
+      }
+
+      /* IMPACT */
+      .impact-section {
+         background: #f8f9fa;
+      }
+
+      .impact-box {
+         background: #fff;
+         padding: 30px 20px;
+         border-radius: 16px;
+         transition: all 0.3s ease;
+      }
+
+      .impact-box:hover {
+         transform: translateY(-8px);
+      }
+
+      .impact-number {
+         font-size: 56px;
+         font-weight: 800;
+         color: #16a34a;
+      }
+
+      .impact-label {
+         font-weight: 700;
+         text-transform: uppercase;
+         color: #16a34a;
+         margin-bottom: 10px;
+      }
+
+      .impact-text {
+         font-size: 14px;
+         color: #555;
+      }
+
+      .impact-section {
+         background: #f8f9fa;
+      }
+
+      .impact-card {
+         background: #fff;
+         padding: 40px 25px;
+         border-radius: 18px;
+         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      }
+
+      .impact-number {
+         font-size: 56px;
+         font-weight: 800;
+         color: #16a34a;
+      }
+
+      .impact-label {
+         font-weight: 700;
+         text-transform: uppercase;
+         color: #16a34a;
+         margin-bottom: 10px;
+      }
+
+      /* ===== HEADER ===== */
+      .header {
+         background: #ffffff;
+         padding: 12px 0;
+         box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+         z-index: 999;
+      }
+
+      /* LOGO IMAGE ONLY */
+      .logo {
+         padding: 0;
+         background: transparent;
+         border: none;
+      }
+
+      .logo-img {
+         max-height: 60px;
+         width: auto;
+         display: block;
+         background: transparent;
+         border: none;
+         box-shadow: none;
+      }
+
+      /* NAV MENU */
+      .navmenu ul {
+         list-style: none;
+         display: flex;
+         align-items: center;
+         margin: 0;
+         padding: 0;
+      }
+
+      .navmenu ul li {
+         position: relative;
+      }
+
+      .navmenu ul li a {
+         padding: 10px 16px;
+         font-weight: 600;
+         color: #1f2937;
+         text-decoration: none;
+         transition: 0.3s;
+      }
+
+      .navmenu ul li a:hover,
+      .navmenu ul li a.active {
+         color: #16a34a;
+      }
+
+      /* DROPDOWN */
+      .navmenu .dropdown ul {
+         position: absolute;
+         top: 120%;
+         left: 0;
+         background: #fff;
+         padding: 10px 0;
+         border-radius: 12px;
+         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+         display: none;
+         min-width: 200px;
+      }
+
+      .navmenu .dropdown:hover ul {
+         display: block;
+      }
+
+      .navmenu .dropdown ul li a {
+         padding: 10px 20px;
+         display: block;
+         font-weight: 500;
+      }
+
+      /* DONATE BUTTON (NO BORDER) */
+      .donate-btn {
+         background: #16a34a;
+         color: #fff;
+         padding: 12px 30px;
+         border-radius: 50px;
+         font-weight: 600;
+         text-decoration: none;
+         border: none !important;
+         outline: none !important;
+         box-shadow: none !important;
+         transition: 0.3s ease;
+      }
+
+      .donate-btn:hover {
+         background: #15803d;
+         color: #fff;
+      }
+
+      /* MOBILE */
+      .mobile-nav-toggle {
+         font-size: 28px;
+         cursor: pointer;
+         display: none;
+      }
+
+      .impact-section {
+         background: linear-gradient(180deg, #f8fafc, #ffffff);
+      }
+
+      .impact-title {
+         font-size: 2.4rem;
+         font-weight: 800;
+         color: #0f172a;
+      }
+
+      .impact-subtitle {
+         max-width: 680px;
+         margin: 10px auto 20px;
+         font-size: 1.05rem;
+         color: #64748b;
+      }
+
+      .impact-line {
+         width: 120px;
+         height: 4px;
+         background: #22c55e;
+         margin: 0 auto 30px;
+         border-radius: 10px;
+      }
+
+      /* Card */
+      .impact-card {
+         background: #fff;
+         border-radius: 24px;
+         padding: 30px 20px;
+         height: 100%;
+         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+         transition: all 0.35s ease;
+      }
+
+      .impact-card:hover {
+         transform: translateY(-10px);
+         box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+      }
+
+      /* Circle Image */
+      .circle-img {
+         width: 170px;
+         height: 170px;
+         margin: 0 auto 18px;
+         border-radius: 50%;
+         overflow: hidden;
+         border: 8px solid #e5e7eb;
+         transition: all 0.35s ease;
+      }
+
+      .impact-card:hover .circle-img {
+         border-color: #22c55e;
+      }
+
+      .circle-img img {
+         width: 100%;
+         height: 100%;
+         object-fit: cover;
+      }
+
+      /* Text */
+      .impact-card h6 {
+         font-size: 1.05rem;
+         font-weight: 700;
+         color: #0f172a;
+         line-height: 1.4;
+      }
+
+      @media (max-width: 991px) {
+         .navmenu ul {
+            display: none;
+         }
+
+         .mobile-nav-toggle {
+            display: block;
+         }
+      }
+
+      .circle-img {
+         width: 180px;
+         height: 180px;
+         border-radius: 50%;
+         overflow: hidden;
+         border: 8px solid #e5e5e5;
+      }
+
+      .cta-ultimate {
+         padding: 100px 0;
+         background: linear-gradient(120deg, #0f172a, #064e3b, #166534);
+      }
+
+      .cta-glass {
+         background: rgba(255, 255, 255, 0.12);
+         backdrop-filter: blur(14px);
+         -webkit-backdrop-filter: blur(14px);
+         border-radius: 30px;
+         padding: 70px 35px;
+         color: #fff;
+         max-width: 900px;
+         margin: auto;
+         box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+         position: relative;
+         overflow: hidden;
+      }
+
+      .cta-glass::before {
+         content: "";
+         position: absolute;
+         inset: 0;
+         border-radius: 30px;
+         border: 1px solid rgba(255, 255, 255, 0.25);
+      }
+
+      .cta-badge {
+         display: inline-block;
+         padding: 8px 22px;
+         background: rgba(255, 255, 255, 0.18);
+         border-radius: 50px;
+         font-size: 14px;
+         font-weight: 600;
+         margin-bottom: 20px;
+      }
+
+      .cta-heading {
+         font-size: 2.6rem;
+         font-weight: 800;
+         margin-bottom: 18px;
+      }
+
+      .cta-subtext {
+         font-size: 1.15rem;
+         max-width: 700px;
+         margin: 0 auto 35px;
+         opacity: 0.95;
+      }
+
+      .cta-actions .btn {
+         padding: 15px 38px;
+         border-radius: 50px;
+         font-weight: 700;
+         margin: 10px;
+         transition: all 0.3s ease;
+      }
+
+      .cta-actions .btn-light {
+         color: #166534;
+      }
+
+      .cta-actions .btn-light:hover {
+         transform: translateY(-3px);
+         box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      }
+
+      .cta-actions .btn-outline-light:hover {
+         background: #fff;
+         color: #166534;
+         transform: translateY(-3px);
+      }
+
+      /* ===== DEFAULT CURSOR + SMOOTH DOT ===== */
+      #cursor-dot {
+         position: fixed;
+         top: 0;
+         left: 0;
+         width: 8px;
+         height: 8px;
+         background: #5b5bff;
+         border-radius: 50%;
+         pointer-events: none;
+         z-index: 9999999;
+         transform: translate(-50%, -50%);
+      }
+
+      a:hover~#cursor-dot,
+      button:hover~#cursor-dot {
+         transform: scale(1.6);
+      }
+   </style>
+   <script>
+      document.addEventListener("DOMContentLoaded", () => {
+         const counters = document.querySelectorAll(".impact-number");
+
+         counters.forEach(counter => {
+            let start = 0;
+            const end = +counter.getAttribute("data-target");
+            const speed = 50;
+
+            const update = () => {
+               start += Math.ceil(end / speed);
+               if (start < end) {
+                  counter.innerText = start;
+                  setTimeout(update, 30);
+               } else {
+                  counter.innerText = end + "+";
+               }
+            };
+
+            update();
+         });
+      });
+   </script>
+</head>
+<script>
+   document.addEventListener("DOMContentLoaded", function () {
+
+      const dot = document.getElementById("cursor-dot");
+      if (!dot) return;
+
+      let mouseX = window.innerWidth / 2;
+      let mouseY = window.innerHeight / 2;
+      let dotX = mouseX;
+      let dotY = mouseY;
+
+      document.addEventListener("mousemove", function (e) {
+         mouseX = e.clientX;
+         mouseY = e.clientY;
+      });
+
+      function animateDot() {
+         dotX += (mouseX - dotX) * 0.2;
+         dotY += (mouseY - dotY) * 0.2;
+
+         dot.style.left = dotX + "px";
+         dot.style.top = dotY + "px";
+
+         requestAnimationFrame(animateDot);
+      }
+
+      animateDot();
+   });
+</script>
+
+<body class="index-page">
+   <div id="cursor-dot"></div>
+   <!-- ===== HEADER START ===== -->
+   <header id="header" class="header fixed-top">
+      <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+         <!-- LOGO (IMAGE ONLY) -->
+         <a href="index.html">
+            <img src="assets/img/gallery/final-project.jpg" alt="NGO Logo" width="50" height="50">
+         </a>
+
+         <!-- NAV MENU -->
+         <nav id="navmenu" class="navmenu">
+            <ul>
+               <li><a href="index.html" class="active">Home</a></li>
+               <li><a href="#our-impact">Our Impact</a></li>
+               <li><a href="#about">About</a></li>
+               <li><a href="#speakers">Speakers</a></li>
+               <li><a href="venue.html">Venue</a></li>
+               <li class="dropdown">
+                  <a href="#"><span>More</span> <i class="bi bi-chevron-down"></i></a>
+                  <ul>
+                     <li><a href="speaker-details.html">Speaker Details</a></li>
+                     <li><a href="terms.html">Terms</a></li>
+                     <li><a href="privacy.html">Privacy</a></li>
+                  </ul>
+               </li>
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+         </nav>
+         <!-- DONATE BUTTON -->
+         <a href="buy-tickets.html">
+            <img src="assets/img/gallery/G20.jpg" alt="Donate" width="50" height="50">
+         </a>
+
+      </div>
+   </header>
+   <!-- ===== HEADER END ===== -->
+   <!-- ==== HEADER END ===== -->
+   <main class="main">
+      <!-- ===== HERO SECTION START ===== -->
+      <section id="hero" class="hero-section py-5 mt-5">
+         <div class="container">
+            <div class="row align-items-center">
+               <!-- LEFT CONTENT -->
+               <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                  <h1 class="hero-title mb-3">
+                     ST, SC & NGO Empowerment Summit 2026
+                  </h1>
+                  <p class="hero-subtitle mb-4">
+                     Empowering Communities Through Education, Equality & Opportunity
+                  </p>
+                  <p class="hero-description mb-4">
+                     This summit is dedicated to the empowerment of Scheduled Tribes (ST),
+                     Scheduled Castes (SC), and Non-Governmental Organizations (NGOs).
+                     The event focuses on education, skill development, government schemes,
+                     digital inclusion, employment opportunities, and sustainable social growth.
+                     Together, we work to build an inclusive and equitable future.
+                  </p>
+                  <a href="buy-tickets.html" class="btn btn-success btn-lg px-4">
+                     Donate Now
+                  </a>
+               </div>
+               <!-- RIGHT IMAGE -->
+               <div class="col-lg-6 text-center" data-aos="fade-left">
+                  <img src="assets/img/gallery/project-1.jpg" alt="" class="img-fluid rounded-4 shadow hero-image">
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ===== HERO SECTION END ===== -->
+      <!-- ===== OUR IMPACT SECTION START ===== -->
+      <section class="py-5 impact-section">
+         <div class="container">
+            <div class="row mb-5">
+               <div class="col text-center">
+                  <h2 class="fw-bold text-uppercase" id="our-impact">
+                     <a href="#Our_Impact" class="section-link">Our Impact</a>
+                  </h2>
+               </div>
+            </div>
+            <div class="row g-4 text-center">
+               <div class="col-lg-3 col-md-6">
+                  <div class="impact-card">
+                     <h1 class="impact-number" data-target="20">0</h1>
+                     <h5 class="impact-label">LAC</h5>
+                     <p>children and their families impacted every year</p>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6">
+                  <div class="impact-card">
+                     <h1 class="impact-number" data-target="2000">0</h1>
+                     <h5 class="impact-label">Villages</h5>
+                     <p>villages and slums reached across the country</p>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6">
+                  <div class="impact-card">
+                     <h1 class="impact-number" data-target="400">0</h1>
+                     <h5 class="impact-label">Projects</h5>
+                     <p>projects in education, healthcare & women empowerment</p>
+                  </div>
+               </div>
+               <div class="col-lg-3 col-md-6">
+                  <div class="impact-card">
+                     <h1 class="impact-number" data-target="27">0</h1>
+                     <h5 class="impact-label">States</h5>
+                     <p>including the remotest areas of India</p>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- ===== OUR IMPACT SECTION END ===== -->
+      <!-- About Section -->
+      </section><!-- /About Section -->
+      <section class="impact-section py-5">
+         <div class="container text-center">
+            <!-- Heading -->
+            <h2 class="impact-title">How We Work to Make a Difference</h2>
+            <p class="impact-subtitle">
+               Creating meaningful change through compassion, care, and community-driven action
+            </p>
+            <div class="impact-line"></div>
+            <!-- Cards -->
+            <div class="row justify-content-center g-4 mt-4">
+               <div class="col-6 col-md-3">
+                  <div class="impact-card">
+                     <div class="circle-img">
+                        <img src="assets/img/gallery/project-preview.jpg" alt="Community Child Welfare">
+                     </div>
+                     <h6>Community <br>Child Welfare</h6>
+                  </div>
+               </div>
+               <div class="col-6 col-md-3">
+                  <div class="impact-card">
+                     <div class="circle-img">
+                        <img src="assets/img/gallery/project-3.jpg">
+                     </div>
+                     <h6>Senior <br>Citizen Support</h6>
+                  </div>
+               </div>
+               <div class="col-6 col-md-3">
+                  <div class="impact-card">
+                     <div class="circle-img">
+                        <img src="assets/img/gallery/b341dcbaca.jpg">
+                     </div>
+                     <h6>Healthy <br>Children Programme</h6>
+                  </div>
+               </div>
+               <div class="col-6 col-md-3">
+                  <div class="impact-card">
+                     <div class="circle-img">
+                        <img src="assets/img/gallery/project-main.jpg">
+                     </div>
+                     <h6>Urban Poor <br>Support Programme</h6>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- Schedule Section -->
+      <section id="about" class="about section">
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <!-- TOP ROW -->
+            <div class="row align-items-center mb-5">
+               <!-- LEFT CONTENT -->
+               <div class="col-lg-6 mb-4 mb-lg-0">
+                  <div class="content">
+                     <h2 data-aos="fade-up" data-aos-delay="200">
+                        Building Hope, Dignity & Opportunities for Every Community
+                     </h2>
+                     <p data-aos="fade-up" data-aos-delay="300">
+                        We are a mission-driven organization committed to empowering
+                        Scheduled Tribes (ST), Scheduled Castes (SC), and marginalized
+                        communities through education, healthcare, livelihood support,
+                        and social awareness programs.
+                     </p>
+                     <p data-aos="fade-up" data-aos-delay="400">
+                        Our approach focuses on long-term, sustainable development.
+                        By working closely with local communities, NGOs, government
+                        departments, and CSR partners, we ensure that every initiative
+                        creates measurable and lasting impact at the grassroots level.
+                     </p>
+                     <!-- STATS -->
+                     <div class="stats-grid mt-4" data-aos="fade-up" data-aos-delay="500">
+                        <div class="stat-item">
+                           <div class="stat-number">18+</div>
+                           <div class="stat-label">Years of Service</div>
+                        </div>
+                        <div class="stat-item">
+                           <div class="stat-number">2200+</div>
+                           <div class="stat-label">Villages Covered</div>
+                        </div>
+                        <div class="stat-item">
+                           <div class="stat-number">450+</div>
+                           <div class="stat-label">Development Projects</div>
+                        </div>
+                        <div class="stat-item">
+                           <div class="stat-number">25L+</div>
+                           <div class="stat-label">Lives Touched</div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- RIGHT CARD -->
+               <div class="col-lg-6">
+                  <div class="image-wrapper" data-aos="zoom-in" data-aos-delay="300">
+                     <div class="floating-card" data-aos="fade-up" data-aos-delay="600">
+                        <div class="card-icon">
+                           <i class="bi bi-hand-heart"></i>
+                        </div>
+                        <div class="card-content">
+                           <h4>People-Centered Approach</h4>
+                           <p>
+                              Every program is designed with community participation,
+                              dignity, and local ownership at its core.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- CORE WORK AREAS -->
+            <div class="features-grid">
+               <div class="row g-4">
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-book-half"></i>
+                        </div>
+                        <h4>Education & Child Development</h4>
+                        <p>
+                           Improving access to quality education, digital learning,
+                           scholarships, and school retention for children and youth.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-hospital"></i>
+                        </div>
+                        <h4>Healthcare & Nutrition</h4>
+                        <p>
+                           Strengthening primary healthcare, maternal care,
+                           nutrition programs, and health awareness initiatives.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-tools"></i>
+                        </div>
+                        <h4>Skill Development & Employment</h4>
+                        <p>
+                           Enabling youth and adults with vocational training,
+                           entrepreneurship support, and employment pathways.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-person-arms-up"></i>
+                        </div>
+                        <h4>Women Empowerment</h4>
+                        <p>
+                           Supporting women through self-help groups,
+                           leadership training, and financial inclusion programs.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-clipboard-check"></i>
+                        </div>
+                        <h4>Access to Government Schemes</h4>
+                        <p>
+                           Ensuring awareness, eligibility, and last-mile delivery
+                           of welfare and development schemes.
+                        </p>
+                     </div>
+                  </div>
+                  <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="700">
+                     <div class="feature-card">
+                        <div class="feature-icon">
+                           <i class="bi bi-tree"></i>
+                        </div>
+                        <h4>Sustainable Development</h4>
+                        <p>
+                           Promoting environment-friendly practices and
+                           sustainable livelihoods for long-term community resilience.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <!-- CTA -->
+            <section class="cta-ultimate mt-5" data-aos="zoom-in">
+               <div class="container">
+                  <div class="cta-glass text-center">
+                     <span class="cta-badge">Join the Movement</span>
+                     <h2 class="cta-heading">
+                        Together, We Can Transform Lives
+                     </h2>
+                     <p class="cta-subtext">
+                        Your support empowers underserved ST & SC communities through
+                        education, healthcare, nutrition, and sustainable livelihoods.
+                     </p>
+                     <div class="cta-actions">
+                        <a href="buy-tickets.html" class="btn btn-light btn-lg">
+                           Support Our Mission
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-light btn-lg">
+                           Partner With Us
+                        </a>
+                     </div>
+                  </div>
+               </div>
+            </section>
+         </div>
+      </section>
+      </section><!-- /Schedule Section -->
+      <!-- Speakers Section -->
+      <section id="speakers" class="speakers section">
+         <!-- Section Title -->
+         <div class="container section-title" data-aos="fade-up">
+            <h2>Speakers</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+         </div>
+         <!-- End Section Title -->
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row g-4">
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/project-demo.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <div class="speaker-badge">Keynote</div>
+                        <h4>Dr. Anil Kumar</h4>
+                        <p class="speaker-title">Social Development Expert</p>
+                        <p class="speaker-company">Tribal Welfare Initiatives</p>
+                        <p class="speaker-bio">Over 20 years of experience working with Scheduled Tribes and rural
+                           communities
+                           in education, nutrition, and livelihood development.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">Inclusive Growth & Community Empowerment</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/project-showcase.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <div class="speaker-badge">Featured</div>
+                        <h4>Ms. Sunita Devi</h4>
+                        <p class="speaker-title">Women Empowerment Leader</p>
+                        <p class="speaker-company">Self Help Group Federation</p>
+                        <p class="speaker-bio">Actively empowering SC women through skill development, financial
+                           literacy,
+                           and self-employment programs.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">Women Leadership & Livelihoods</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/project-card.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <h4>Mr. Ramesh Patel</h4>
+                        <p class="speaker-title">Education Program Head</p>
+                        <p class="speaker-company">NGO Education Mission</p>
+                        <p class="speaker-bio">Leading education and scholarship programs for ST & SC students
+                           to ensure access to quality learning opportunities.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">Education for Social Equity</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/project-thumbnail.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <h4>Dr. Meena Rao</h4>
+                        <p class="speaker-title">Public Health Specialist</p>
+                        <p class="speaker-company">Community Health Foundation</p>
+                        <p class="speaker-bio">Working on maternal health, child nutrition, and healthcare access
+                           in remote tribal and rural areas.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">Healthcare & Nutrition for All</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/project-banner.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <div class="speaker-badge">Keynote</div>
+                        <h4>Mr. Ajay Singh</h4>
+                        <p class="speaker-title">CSR & Partnership Advisor</p>
+                        <p class="speaker-company">Social Impact Network</p>
+                        <p class="speaker-bio">Building strong partnerships between NGOs, corporates, and government
+                           to scale social impact programs.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">CSR Collaboration & Social Impact</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+               <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="450">
+                  <div class="speaker-card">
+                     <div class="speaker-image">
+                        <img src="assets/img/gallery/case-study-preview.jpg" alt="Speaker" class="img-fluid">
+                        <div class="speaker-overlay">
+                           <div class="social-links">
+                              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                              <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="speaker-content">
+                        <h4>Ms. Kavita Sharma</h4>
+                        <p class="speaker-title">Youth Skill Development Coordinator</p>
+                        <p class="speaker-company">Rural Skill Mission</p>
+                        <p class="speaker-bio">Specialized in vocational training and employment programs
+                           for ST & SC youth across multiple states.
+                        </p>
+                        <div class="speaker-session">
+                           <span class="session-topic">Skill Development & Employment</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Speaker Card -->
+            </div>
+         </div>
+      </section>
+      <!-- /Speakers Section -->
+      <!-- Call To Action Section -->
+      <section id="call-to-action" class="call-to-action section light-background">
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row justify-content-center">
+               <div class="col-lg-8 text-center">
+                  <h2>Empowering Communities for a Better Tomorrow</h2>
+                  <p class="lead">We focus on inclusive growth by supporting children, women, youth, and senior citizens
+                     from marginalized backgrounds.</p>
+               </div>
+            </div>
+            <div class="row justify-content-center mt-5" data-aos="zoom-in" data-aos-delay="200">
+               <div class="col-lg-10">
+                  <div class="cta-card">
+                     <div class="row align-items-center g-4">
+                        <div class="col-lg-6">
+                           <div class="cta-content">
+                              <div class="stats-grid mb-4">
+                                 <div class="stat-item">
+                                    <span class="stat-number" data-purecounter-start="0" data-purecounter-end="2500"
+                                       data-purecounter-duration="2">2500+</span>
+                                    <span class="stat-label">Beneficiaries</span>
+                                 </div>
+                                 <div class="stat-item">
+                                    <span class="stat-number" data-purecounter-start="0" data-purecounter-end="75"
+                                       data-purecounter-duration="2">75+</span>
+                                    <span class="stat-label">Community Leaders</span>
+                                 </div>
+                                 <div class="stat-item">
+                                    <span class="stat-number" data-purecounter-start="0" data-purecounter-end="3"
+                                       data-purecounter-duration="2">15+</span>
+                                    <span class="stat-label">Years of Service</span>
+                                 </div>
+                                 <div class="stat-item">
+                                    <span class="stat-number" data-purecounter-start="0" data-purecounter-end="25"
+                                       data-purecounter-duration="2">120+</span>
+                                    <span class="stat-label">Active Projects</span>
+                                 </div>
+                              </div>
+                              <h4>Creating Lasting Impact in ST & SC Communities</h4>
+                              <h4>Together, Transforming Lives with Dignity & Hope</h4>
+                              <p>We work at the grassroots level to uplift Scheduled Tribes (ST),
+                                 Scheduled Castes (SC), and marginalized communities through education,
+                                 healthcare, nutrition, skill development, and livelihood initiatives.
+                                 Our mission is to create inclusive and sustainable social change.
+                              </p>
+                              <div class="cta-buttons">
+                                 <a href="#" class="btn btn-primary">Support Our Cause</a>
+                                 <a href="#" class="btn btn-outline"> Learn More</a>
+                              </div>
+                              <div class="trust-indicators mt-4">
+                                 <div class="trust-item">
+                                    <i class="bi bi-shield-check"></i>
+                                    <span> Registered & Transparent NGO</span>
+                                 </div>
+                                 <div class="trust-item">
+                                    <i class="bi bi-lightning"></i>
+                                    <span>Grassroots Community Impact</span>
+                                 </div>
+                                 <div class="trust-item">
+                                    <i class="bi bi-calendar-event"></i>
+                                    <span>Government & CSR Aligned Programs</span>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="col-lg-6">
+                           <div class="cta-visual">
+                              <div class="image-stack">
+                                 <img src="assets/img/gallery/portfolio-work2.jpg" alt="Event showcase"
+                                    class="main-image img-fluid" loading="lazy">
+                                 <div class="floating-card card-1" data-aos="fade-up" data-aos-delay="300">
+                                    <div class="card-content">
+                                       <i class="bi bi-people-fill"></i>
+                                       <div>
+                                          <span class="card-number">89%</span>
+                                          <span class="card-text">Beneficiary Satisfaction</span>
+                                       </div>
+                                    </div>
+                                 </div>
+                                 <div class="floating-card card-2" data-aos="fade-up" data-aos-delay="400">
+                                    <div class="card-content">
+                                       <i class="bi bi-star-fill"></i>
+                                       <div>
+                                          <span class="card-number">4.9/5</span>
+                                          <span class="card-text">Lives Impacted</span>
+                                       </div>
+                                    </div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="row justify-content-center mt-5" data-aos="fade-up" data-aos-delay="300">
+               <div class="col-lg-8">
+                  <div class="urgency-bar">
+                     <div class="urgency-content">
+                        <i class="bi bi-heart-fill"></i>
+                        <span class="urgency-text">
+                           Act now – Your support can change lives in underserved ST & SC communities
+                        </span>
+                        <div class="countdown d-flex" data-count="2026/01/15">
+                           <div>
+                              <span class="count-days">00</span>
+                              <small>Days</small>
+                           </div>
+                           <div>
+                              <span class="count-hours">00</span>
+                              <small>Hours</small>
+                           </div>
+                           <div>
+                              <span class="count-minutes">00</span>
+                              <small>Min</small>
+                           </div>
+                           <div>
+                              <span class="count-seconds">00</span>
+                              <small>Sec</small>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- /Call To Action Section -->
+      <!-- Tickets Section -->
+      <section id="tickets" class="tickets section">
+         <!-- Section Title -->
+         <div class="container section-title" data-aos="fade-up">
+            <h2>Make a Meaningful Contribution</h2>
+            <p>Every donation directly supports grassroots initiatives that bring dignity, opportunity, and hope to
+               underserved communities across India.</p>
+         </div>
+         <!-- End Section Title -->
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="row justify-content-center">
+               <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                  <div class="ticket-card">
+                     <div class="ticket-header">
+                        <div class="ticket-icon">
+                           <i class="bi bi-calendar-event"></i>
+                        </div>
+                        <h4 class="ticket-title">Support a Family</h4>
+                        <div class="price-section">
+                           <span class="currency">$</span>
+                           <span class="amount">1,000</span>
+                        </div>
+                        <p class="ticket-subtitle">One-time contribution</p>
+                     </div>
+                     <div class="ticket-body">
+                        <ul class="benefits-list">
+                           <li><i class="bi bi-check2"></i> Education support for children</li>
+                           <li><i class="bi bi-check2"></i>Nutrition & healthcare assistance</li>
+                           <li><i class="bi bi-check2"></i>Livelihood & skill development</li>
+                           <li><i class="bi bi-x"></i> Direct community impact</li>
+                           <li><i class="bi bi-x"></i>Transparent fund utilization</li>
+                        </ul>
+                        <a href="buy-tickets.html" class="ticket-btn">DONATE NOW</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Ticket Card -->
+               <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                  <div class="ticket-card premium">
+                     <div class="ticket-header">
+                        <div class="ticket-icon">
+                           <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h4 class="ticket-title">Support a Family</h4>
+                        <div class="price-section">
+                           <span class="currency">$</span>
+                           <span class="amount">₹2,500</span>
+                        </div>
+                        <p class="ticket-subtitle">Best value contribution</p>
+                     </div>
+                     <div class="ticket-body">
+                        <ul class="benefits-list">
+                           <li><i class="bi bi-check2"></i>Education support for children</li>
+                           <li><i class="bi bi-check2"></i> Monthly nutrition assistance</li>
+                           <li><i class="bi bi-check2"></i>Healthcare & hygiene support</li>
+                           <li><i class="bi bi-check2"></i>Skill & livelihood initiatives</li>
+                           <li><i class="bi bi-x"></i> Transparent fund utilization</li>
+                        </ul>
+                        <a href="buy-tickets.html" class="ticket-btn">DONATE NOW</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Ticket Card -->
+               <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                  <div class="ticket-card">
+                     <div class="ticket-header">
+                        <div class="ticket-icon">
+                           <i class="bi bi-gem"></i>
+                        </div>
+                        <h4 class="ticket-title">Community Impact Partner</h4>
+                        <div class="price-section">
+                           <span class="currency">$</span>
+                           <span class="amount">₹10,000+</span>
+                        </div>
+                        <p class="ticket-subtitle">For organizations & donors</p>
+                     </div>
+                     <div class="ticket-body">
+                        <ul class="benefits-list">
+                           <li><i class="bi bi-check2"></i>Support multiple families</li>
+                           <li><i class="bi bi-check2"></i> High-impact community projects</li>
+                           <li><i class="bi bi-check2"></i> Impact reports & transparency</li>
+                           <li><i class="bi bi-check2"></i> Education & nutrition support</li>
+                           <li><i class="bi bi-check2"></i>Healthcare & livelihood assistance</li>
+                        </ul>
+                        <a href="buy-tickets.html" class="ticket-btn">DONATE NOW</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Ticket Card -->
+               <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                  <div class="ticket-card">
+                     <div class="ticket-header">
+                        <div class="ticket-icon">
+                           <i class="bi bi-bank"></i>
+                        </div>
+                        <h4 class="ticket-title">VIP</h4>
+                        <div class="price-section">
+                           <span class="currency">$</span>
+                           <span class="amount">₹50,000+</span>
+                        </div>
+                        <p class="ticket-subtitle">Exclusive access</p>
+                     </div>
+                     <div class="ticket-body">
+                        <ul class="benefits-list">
+                           <li><i class="bi bi-check2"></i> Support multiple families & community projects</li>
+                           <li><i class="bi bi-check2"></i> Transparent impact reporting & accountability</li>
+                           <li><i class="bi bi-check2"></i> High-impact education, nutrition & healthcare support</li>
+                           <li><i class="bi bi-check2"></i>Long-term livelihood & community development</li>
+                           <li><i class="bi bi-check2"></i> Scalable community impact initiatives</li>
+                        </ul>
+                        <a href="buy-tickets.html" class="ticket-btn">DONATE NOW</a>
+                     </div>
+                  </div>
+               </div>
+               <!-- End Ticket Card -->
+            </div>
+         </div>
+      </section>
+      <!-- /Tickets Section -->
+      <!-- Testimonials Section -->
+      <section id="testimonials" class="testimonials section light-background">
+         <!-- Section Title -->
+         <div class="container section-title" data-aos="fade-up">
+            <h2>Testimonials</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+         </div>
+         <!-- End Section Title -->
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonials-slider swiper init-swiper">
+               <script type="application/json" class="swiper-config">
+                     {
+                       "slidesPerView": 1,
+                       "loop": true,
+                       "speed": 600,
+                       "autoplay": {
+                         "delay": 5000
+                       },
+                       "navigation": {
+                         "nextEl": ".swiper-button-next",
+                         "prevEl": ".swiper-button-prev"
+                       }
+                     }
+                  </script>
+               <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                     <div class="testimonial-item">
+                        <div class="row">
+                           <div class="col-lg-8">
+                              <center>
+                                 <h2>Creating Real Change at the Grassroots</h2>
+                              </center>
+                              <p>
+                                 Working closely with this organization has shown us how meaningful change happens when
+                                 communities are placed at the center. Their work in education, healthcare, and
+                                 nutrition has directly improved the lives of ST and SC families.
+                              </p>
+                              <p>
+                                 Their transparent approach, dedication at the grassroots level, and strong partnerships
+                                 make them a trusted organization for long-term social impact. The difference they
+                                 create is visible, measurable, and truly inspiring.
+                              </p>
+                              <div class="profile d-flex align-items-center">
+                                 <img src="assets/img/gallery/work-sample.jpg" class="profile-img" alt="">
+                                 <div class="profile-info">
+                                    <h3>Ramesh Kumar</h3>
+                                    <span>Community Beneficiary</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-lg-4 d-none d-lg-block">
+                              <div class="featured-img-wrapper">
+                                 <img src="assets/img/gallery/work-sample.jpg" class="featured-img" alt="">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Testimonial Item -->
+                  <div class="swiper-slide">
+                     <div class="testimonial-item">
+                        <div class="row">
+                           <div class="col-lg-8">
+                              <center>
+                                 <h2>A Trusted Partner for Social Impact</h2>
+                              </center>
+                              <p>
+                                 We have witnessed first-hand the organization’s commitment to inclusive development and
+                                 community empowerment. Their programs are well-structured, transparent, and aligned
+                                 with real needs on the ground.
+                              </p>
+                              <p>
+                                 Partnering with them has enabled us to support sustainable initiatives that uplift
+                                 marginalized communities and create lasting impact.
+                              </p>
+                              <div class="profile d-flex align-items-center">
+                                 <img src="assets/img/gallery/work-preview.jpg" class="profile-img" alt="">
+                                 <div class="profile-info">
+                                    <h3>Anita Sharma</h3>
+                                    <span>CSR Partner</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-lg-4 d-none d-lg-block">
+                              <div class="featured-img-wrapper">
+                                 <img src="assets/img/gallery/work-preview.jpg" class="featured-img" alt="">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Testimonial Item -->
+                  <div class="swiper-slide">
+                     <div class="testimonial-item">
+                        <div class="row">
+                           <div class="col-lg-8">
+                              <center>
+                                 <h2>Hope That Changes Lives</h2>
+                              </center>
+                              <p>
+                                 This organization brings hope, dignity, and opportunity to communities that need it the
+                                 most. Their work has helped children continue education, families access healthcare,
+                                 and youth build sustainable livelihoods.
+                              </p>
+                              <p>
+                                 The impact they create goes beyond numbers—it changes lives.
+                              </p>
+                              <div class="profile d-flex align-items-center">
+                                 <img src="assets/img/gallery/case-study-preview.jpg" class="profile-img" alt="">
+                                 <div class="profile-info">
+                                    <h3>Sita Devi</h3>
+                                    <span>Programme Beneficiary</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-lg-4 d-none d-lg-block">
+                              <div class="featured-img-wrapper">
+                                 <img src="assets/img/gallery/case-study-preview.jpg" class="featured-img" alt="">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Testimonial Item -->
+                  <div class="swiper-slide">
+                     <div class="testimonial-item">
+                        <div class="row">
+                           <div class="col-lg-8">
+                              <h2>Empowering Communities with Dignity</h2>
+                              <p>
+                                 The organization’s work has brought meaningful change to our community. Through
+                                 education support, healthcare access, and livelihood initiatives, families have gained
+                                 confidence, stability, and hope for a better future.
+                              </p>
+                              <p>
+                                 What truly stands out is their transparent approach and commitment to working at the
+                                 grassroots level. Their efforts continue to create long-term impact for ST and SC
+                                 communities.
+                              </p>
+                              <div class="profile d-flex align-items-center">
+                                 <img src="assets/img/gallery/portfolio-project1.jpg" class="profile-img" alt="">
+                                 <div class="profile-info">
+                                    <center>
+                                       <h3>Kavita Devi</h3>
+                                    </center>
+                                    <span>Community Leader</span>
+                                 </div>
+                              </div>
+                           </div>
+                           <div class="col-lg-4 d-none d-lg-block">
+                              <div class="featured-img-wrapper">
+                                 <img src="assets/img/gallery/portfolio-project1.jpg" class="featured-img" alt="">
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Testimonial Item -->
+               </div>
+               <div class="swiper-navigation w-100 d-flex align-items-center justify-content-center">
+                  <div class="swiper-button-prev"></div>
+                  <div class="swiper-button-next"></div>
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- /Testimonials Section -->
+      <!-- Gallery Section -->
+      <section id="gallery" class="gallery section">
+         <div class="container" data-aos="fade-up" data-aos-delay="100">
+            <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+               <ul class="gallery-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
+                  <li data-filter="*" class="filter-active">All</li>
+                  <li data-filter=".filter-nature">Nature</li>
+                  <li data-filter=".filter-architecture">Architecture</li>
+                  <li data-filter=".filter-people">People</li>
+               </ul>
+               <div class="row gallery-grid isotope-container" data-aos="fade-up" data-aos-delay="300">
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-nature">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/app-preview.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <center>
+                              <h4>ST & SC Community Empowerment</h4>
+                           </center>
+                           <p>Hum ST aur SC samuday ke logon ko sarkari yojnaon, shiksha aur rojgaar ke avsar se jodne
+                              ka kaam kar rahe hain.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-1.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-architecture">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/website-preview.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>ST & SC Community Development</h4>
+                           <p>We work towards education, skill development, and social empowerment of ST and SC
+                              communities.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-2.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-people">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/ngo-near-me-6212979_1280.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Community Outreach</h4>
+                           <p>We actively engage with ST and SC communities through ground-level programs and awareness
+                              drives.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-3.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-nature">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/ui-preview.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Educational Support</h4>
+                           <p>Providing learning resources and guidance to ST and SC students for a better future.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-4.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-architecture">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/e1.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Field Activities</h4>
+                           <p>On-ground support and engagement with ST–SC communities.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-5.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-people">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/child-education-02.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Voices from the Community</h4>
+                           <p>Real stories and real impact from our work with ST and SC families.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/save-the-children-india.jpg" title="View Image"
+                                 class="glightbox"><i class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-nature">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/19429287_903.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Social Upliftment</h4>
+                           <p>Focused on education and empowerment of ST–SC communities.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-7.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+                  <div class="col-xl-3 col-md-4 col-sm-6 gallery-item isotope-item filter-architecture">
+                     <div class="gallery-card">
+                        <div class="gallery-image">
+                           <img src="assets/img/gallery/g-03.jpg" class="img-fluid" alt="">
+                        </div>
+                        <div class="gallery-overlay">
+                           <h4>Historical Places</h4>
+                           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                           <div class="gallery-actions">
+                              <a href="assets/img/gallery/gallery-8.webp" title="View Image" class="glightbox"><i
+                                    class="bi bi-eye"></i></a>
+                              <a href="gallery-details.html"><i class="bi bi-info-circle"></i></a>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <!-- End Gallery Item -->
+               </div>
+            </div>
+         </div>
+      </section>
+      <!-- /Gallery Section -->
+   </main>
+   <footer id="footer" class="footer position-relative light-background">
+      <div class="container footer-top">
+         <div class="row gy-4">
+            <div class="col-lg-4 col-md-6 footer-about">
+               <a href="index.html">
+                  <img src="assets/img/gallery/final-project.jpg" alt="" height="80px" width="80px"
+                     style="padding-left: 30px;">
+               </a>
+               <div class="footer-contact pt-3">
+                  <p>SC / ST Welfare Trust Office,</p>
+                  <p>Near Community Hall, District Headquarters, India</p>
+                  <p class="mt-3"><strong>Phone:</strong> <span>+91 9XXXXXXXXX</span></p>
+                  <p><strong>Email:</strong> <span>support@scstngo.org</span></p>
+               </div>
+               <div class="social-links d-flex mt-4">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+               </div>
+            </div>
+            <div class="col-lg-2 col-md-3 footer-links">
+               <h4>Useful Links</h4>
+               <ul>
+                  <li><a href="#">About Our NGO</a></li>
+                  <li><a href="#">SC / ST Welfare Programs</a></li>
+                  <li><a href="#">Education & Scholarship Support</a></li>
+                  <li><a href="#">Skill Development & Training</a></li>
+                  <li><a href="#">Legal Aid & Rights Support</a></li>
+               </ul>
+            </div>
+            <div class="col-lg-2 col-md-3 footer-links">
+               <h4>Our Services</h4>
+               <ul>
+                  <li><a href="#">Educational Support</a></li>
+                  <li><a href="#">Skill Development Programs</a></li>
+                  <li><a href="#">Scholarship Assistance</a></li>
+                  <li><a href="#">Career Guidance</a></li>
+                  <li><a href="#">Social Awareness Campaigns</a></li>
+               </ul>
+            </div>
+            <div class="col-lg-2 col-md-3 footer-links">
+               <h4>Our Initiatives</h4>
+               <ul>
+                  <li><a href="#">Education for ST & SC Students</a></li>
+                  <li><a href="#">Skill Development Programs</a></li>
+                  <li><a href="#">Scholarship & Financial Aid</a></li>
+                  <li><a href="#">Awareness of Rights & Welfare Schemes</a></li>
+                  <li><a href="#">Community Empowerment</a></li>
+               </ul>
+            </div>
+            <div class="col-lg-2 col-md-3 footer-links">
+               <h4>Our Programs</h4>
+               <ul>
+                  <li><a href="#">Education Support</a></li>
+                  <li><a href="#">Skill Development</a></li>
+                  <li><a href="#">Scholarship Guidance</a></li>
+                  <li><a href="#"> Career Counseling</a></li>
+                  <li><a href="#"> Community Welfare</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+         <p>© <span>Copyright</span> <strong class="px-1 sitename">Eventix</strong> <span>All Rights Reserved</span></p>
+         <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you've purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+            Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+         </div>
+      </div>
+   </footer>
+   <!-- Scroll Top -->
+   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+         class="bi bi-arrow-up-short"></i></a>
+   <!-- Preloader -->
+   <div id="preloader"></div>
+   <!-- Vendor JS Files -->
+   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+   <script src="assets/vendor/php-email-form/validate.js"></script>
+   <script src="assets/vendor/aos/aos.js"></script>
+   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+   <!-- Main JS File -->
+   <script src="assets/js/main.js"></script>
+</body>
+
+</html>
